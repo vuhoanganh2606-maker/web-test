@@ -1,0 +1,1249 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="vi" class="scroll-smooth"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;CMMB Việt Nam - Du Học Nghề Đức Uy Tín &amp; Chuyên Nghiệp Hàng Đầu&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Tailwind CSS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Google Fonts: Inter &amp; Playfair Display for Premium Look --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,400&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- FontAwesome Icons --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tailwind.config = {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>theme: {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>extend: {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>colors: {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>brand: {</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>navy: '#0B192C',</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>blue: '#1E3E62',</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>gold: '#FFD700',</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>amber: '#F1C40F',</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>light: '#F8FAFC',</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>slate: '#475569'</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>fontFamily: {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>sans: ['Inter', 'sans-serif'],</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>serif: ['Playfair Display', 'serif'],</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.gradient-hero {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #0B192C 0%, #1E3E62 100%);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.glow-gold {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.blur-backdrop {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>backdrop-filter: blur(8px);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Custom scrollbar */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-track {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #0B192C;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-thumb {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #F1C40F;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="bg-slate-50 text-slate-800 font-sans leading-relaxed"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Top Contact Bar --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="bg-brand-navy text-slate-300 text-xs py-2 px-4 border-b border-slate-800"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex flex-wrap justify-center gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span&gt;&lt;i class="fa-solid fa-phone text-brand-gold mr-1"&gt;&lt;/i&gt; Hotline HN: 024.7304.1711&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span&gt;&lt;i class="fa-solid fa-phone text-brand-gold mr-1"&gt;&lt;/i&gt; Hotline HCM: 028.7304.1711&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span&gt;&lt;i class="fa-solid fa-envelope text-brand-gold mr-1"&gt;&lt;/i&gt; cmmbvietnam@gmail.com&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex items-center gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="https://cmmbvietnam.com/" target="_blank" class="hover:text-brand-gold transition"&gt;&lt;i class="fa-solid fa-globe mr-1"&gt;&lt;/i&gt; Website chính thức&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-slate-600"&gt;|&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-brand-gold font-semibold"&gt;&lt;i class="fa-solid fa-star mr-1"&gt;&lt;/i&gt; Cam kết tỷ lệ Visa 100%&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Navigation --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-md border-b border-slate-100 transition-all duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Brand Logo --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#" class="flex items-center space-x-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-brand-navy p-2 rounded-lg text-brand-gold font-bold text-2xl tracking-wider border-2 border-brand-gold glow-gold"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>CMMB</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="block text-brand-navy font-extrabold text-lg leading-none tracking-wide"&gt;CMMB VIỆT NAM&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="block text-slate-500 text-xxs font-semibold tracking-widest mt-0.5 uppercase"&gt;Ngoại ngữ &amp; Du học Đức&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Desktop Nav Links --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;nav class="hidden lg:flex space-x-8 text-sm font-semibold text-slate-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#thach-thuc" class="hover:text-brand-blue transition"&gt;Đối Tượng Phù Hợp&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#uu-the" class="hover:text-brand-blue transition"&gt;Ưu Thế Vượt Trội&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#chuong-trinh" class="hover:text-brand-blue transition"&gt;Ngành Học Hot&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#dao-tao" class="hover:text-brand-blue transition"&gt;Đào Tạo &amp; Lab&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#dong-hanh" class="hover:text-brand-blue transition"&gt;CMMB Đồng Hành&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#cam-nhan" class="hover:text-brand-blue transition"&gt;Ý Kiến Học Viên&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- CTA Header Button --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="hidden sm:flex items-center space-x-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#dang-ky" class="bg-gradient-to-r from-brand-amber to-amber-500 text-brand-navy font-bold px-5 py-2.5 rounded-full shadow-md hover:shadow-lg transition-transform hover:-translate-y-0.5 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Đăng Ký Nhận Tư Vấn</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Mobile Menu Toggle --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button onclick="toggleMobileMenu()" class="lg:hidden text-brand-navy focus:outline-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;i class="fa-solid fa-bars text-2xl"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Mobile Drawer menu --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 py-4 space-y-3 shadow-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#thach-thuc" onclick="toggleMobileMenu()" class="block text-slate-700 font-medium py-2 hover:text-brand-blue"&gt;Đối Tượng Phù Hợp&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#uu-the" onclick="toggleMobileMenu()" class="block text-slate-700 font-medium py-2 hover:text-brand-blue"&gt;Ưu Thế Vượt Trội&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#chuong-trinh" onclick="toggleMobileMenu()" class="block text-slate-700 font-medium py-2 hover:text-brand-blue"&gt;Ngành Học Hot&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#dao-tao" onclick="toggleMobileMenu()" class="block text-slate-700 font-medium py-2 hover:text-brand-blue"&gt;Đào Tạo &amp; Lab&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#dong-hanh" onclick="toggleMobileMenu()" class="block text-slate-700 font-medium py-2 hover:text-brand-blue"&gt;CMMB Đồng Hành&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#cam-nhan" onclick="toggleMobileMenu()" class="block text-slate-700 font-medium py-2 hover:text-brand-blue"&gt;Ý Kiến Học Viên&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#dang-ky" onclick="toggleMobileMenu()" class="block bg-brand-navy text-white text-center font-bold py-3 rounded-lg"&gt;ĐĂNG KÝ NGAY&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Hero Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="gradient-hero text-white relative overflow-hidden py-16 lg:py-24"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Background accents --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="absolute -top-40 -right-40 w-96 h-96 bg-brand-amber/20 rounded-full filter blur-3xl"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="absolute -bottom-40 -left-40 w-96 h-96 bg-blue-500/20 rounded-full filter blur-3xl"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid lg:grid-cols-12 gap-12 items-center"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Hero Content --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="lg:col-span-7 space-y-6 text-center lg:text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="inline-flex items-center space-x-2 bg-white/10 px-4 py-1.5 rounded-full text-brand-gold text-xs font-semibold tracking-wide border border-white/20"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-award"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;THƯƠNG HIỆU DU HỌC ĐỨC SỐ 1 VIỆT NAM&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold tracking-tight leading-tight"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>DU HỌC NGHỀ MIỄN PHÍ &lt;br class="hidden sm:inline"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-brand-gold"&gt;TẠI CHLB ĐỨC&lt;/span&gt; CÙNG CMMB</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h1&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-lg text-slate-300 max-w-xl mx-auto lg:mx-0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Chương trình lý tưởng cho ai tìm kiếm kế hoạch phát triển tương lai dài hạn và bền vững! Miễn 100% học phí, nhận lương thực hành hàng tháng từ &lt;span class="text-white font-bold underline decoration-brand-gold"&gt;1000 ~ 1500 Euro&lt;/span&gt; ngay khi đặt chân đến Đức.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Trust Indicators --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-3 gap-4 pt-4 max-w-md mx-auto lg:mx-0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-white/5 p-3 rounded-lg border border-white/10 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="block text-2xl lg:text-3xl font-extrabold text-brand-gold"&gt;10.000+&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="text-xxs uppercase tracking-wider text-slate-400"&gt;Học Viên Tin Tưởng&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-white/5 p-3 rounded-lg border border-white/10 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="block text-2xl lg:text-3xl font-extrabold text-brand-gold"&gt;100%&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="text-xxs uppercase tracking-wider text-slate-400"&gt;Tỷ lệ Đậu Visa&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-white/5 p-3 rounded-lg border border-white/10 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="block text-2xl lg:text-3xl font-extrabold text-brand-gold"&gt;0 VNĐ&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="text-xxs uppercase tracking-wider text-slate-400"&gt;Học phí tại Đức&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- CTA Buttons --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="bg-brand-amber hover:bg-brand-gold text-brand-navy font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-brand-amber/30 transition-all text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Nhận Lộ Trình Tư Vấn Miễn Phí</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#chuong-trinh" class="bg-transparent hover:bg-white/10 border-2 border-white/30 text-white font-semibold px-8 py-4 rounded-xl transition text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Khám Phá Các Ngành Nghề</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Hero Interactive Widget --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="lg:col-span-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-white/10 blur-backdrop p-6 sm:p-8 rounded-2xl border border-white/20 shadow-2xl relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute -top-4 -right-4 bg-red-500 text-white font-bold text-xs px-3 py-1.5 rounded-md transform rotate-6 shadow-md animate-bounce"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>QUÀ TẶNG 500€</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-bold text-white mb-2 text-center"&gt;ĐĂNG KÝ SỚM - ĐÓN ƯU ĐÃI KHỦNG&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-slate-300 text-center mb-6"&gt;Nhận ngay học bổng khóa học/tài liệu giá trị lên tới 500 Euro&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;!-- Quick Form --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;form id="hero-consultation-form" onsubmit="handleFormSubmit(event)" class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;label class="block text-xs font-semibold text-slate-300 mb-1"&gt;Họ và tên của bạn&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="text" required class="w-full bg-white/15 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-slate-400 focus:outline-none focus:border-brand-gold text-sm" placeholder="Nguyễn Văn A"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;label class="block text-xs font-semibold text-slate-300 mb-1"&gt;Số điện thoại (Zalo)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="tel" required class="w-full bg-white/15 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-slate-400 focus:outline-none focus:border-brand-gold text-sm" placeholder="09xx xxx xxx"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;label class="block text-xs font-semibold text-slate-300 mb-1"&gt;Nhu cầu tư vấn ngành&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;select class="w-full bg-white/15 border border-white/20 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-gold text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option class="text-brand-navy" value="Điều dưỡng"&gt;Khối Điều dưỡng / Y tế&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option class="text-brand-navy" value="Nhà hàng - Khách sạn"&gt;Nhà hàng - Khách sạn - Đầu bếp&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option class="text-brand-navy" value="Cơ khí / Điện tử"&gt;Khối Kỹ thuật (Điện, Cơ khí, CNTT)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option class="text-brand-navy" value="Khác"&gt;Ngành học khác&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button type="submit" class="w-full bg-gradient-to-r from-brand-amber to-amber-500 hover:from-brand-gold hover:to-yellow-400 text-brand-navy font-extrabold py-3.5 rounded-xl shadow-xl transition-all hover:scale-[1.02] text-sm tracking-wide"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>GỬI THÔNG TIN - NHẬN ƯU ĐÃI NGAY &lt;i class="fa-solid fa-paper-plane ml-1"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Challenges &amp; Target Profile Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="thach-thuc" class="py-20 bg-white"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center max-w-3xl mx-auto mb-16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-brand-blue font-bold uppercase tracking-widest text-sm"&gt;BẠN ĐANG Ở ĐÂU TRÊN HÀNH TRÌNH TÌM KIẾM TƯƠNG LAI?&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl sm:text-4xl font-serif font-bold text-brand-navy mt-2"&gt;Những Trăn Trở &amp; Thách Thức Phổ Biến&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="h-1 w-20 bg-brand-gold mx-auto mt-4 rounded"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Target 1 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="w-12 h-12 bg-red-100 text-red-600 rounded-xl flex items-center justify-center mb-6 text-xl group-hover:bg-red-600 group-hover:text-white transition-all duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-graduation-cap"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Mới tốt nghiệp THPT?&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Bạn không muốn tiếp tục học lên Đại học tại Việt Nam vì chi phí cao, thời gian dài mà đầu ra việc làm mơ hồ? Bạn muốn tự lập sớm?</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Target 2 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center mb-6 text-xl group-hover:bg-amber-600 group-hover:text-white transition-all duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-book-open"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Đang học Đại học "lối mòn"?&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Chương trình học nặng lý thuyết, xa rời thực tế khiến bạn chán nản? Bạn nhận ra ngành đang học không phù hợp với xu hướng tương lai?</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Target 3 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="w-12 h-12 bg-blue-100 text-brand-blue rounded-xl flex items-center justify-center mb-6 text-xl group-hover:bg-brand-blue group-hover:text-white transition-all duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-briefcase"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Tốt nghiệp nhưng chưa tìm được việc?&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Sau bao năm miệt mài giảng đường, bạn loay hoay với những tấm bằng nhưng vẫn chưa tìm được công việc phù hợp với mức lương mong muốn?</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Target 4 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center mb-6 text-xl group-hover:bg-purple-600 group-hover:text-white transition-all duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-money-bill-trend-up"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Thu nhập trung bình thấp?&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Bạn đang đi làm với thu nhập bấp bênh, khó tích lũy tài chính và cảm thấy không có lộ trình thăng tiến rõ ràng cho tương lai?</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Target 5 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center mb-6 text-xl group-hover:bg-indigo-600 group-hover:text-white transition-all duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-plane-slash"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Du học nước khác không ổn định?&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Đã thử học tại một số quốc gia khác nhưng chi phí sinh hoạt đắt đỏ, khó xin việc và cơ hội định cư gần như bằng không?</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Target 6 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center mb-6 text-xl group-hover:bg-emerald-600 group-hover:text-white transition-all duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-piggy-bank"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Tìm kiếm cơ hội tiết kiệm, định cư?&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Bạn đơn giản là đang tìm kiếm chương trình chất lượng quốc tế với chi phí tối ưu, có thu nhập ngay và lộ trình định cư châu Âu rõ ràng?</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Conclusion statement --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="mt-12 text-center bg-brand-navy text-white p-6 sm:p-8 rounded-2xl glow-gold border border-brand-gold/30"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-base sm:text-lg font-medium"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>"Du học nghề Đức chính là con đường cứu cánh - một chương trình lý tưởng được thiết kế hoàn hảo cho kế hoạch phát triển tương lai dài hạn và bền vững!"</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Comparison section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="uu-the" class="py-20 bg-slate-50 border-t border-slate-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center max-w-3xl mx-auto mb-16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-brand-blue font-bold uppercase tracking-widest text-sm"&gt;SỰ KHÁC BIỆT THỰC SỰ TRÊN THỊ TRƯỜNG&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl sm:text-4xl font-serif font-bold text-brand-navy mt-2"&gt;Vượt Trội Hơn So Với Các Chương Trình Khác&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-slate-500 mt-2"&gt;Hãy so sánh để đưa ra quyết định thông thái nhất cho tương lai của bạn&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="h-1 w-20 bg-brand-gold mx-auto mt-4 rounded"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid lg:grid-cols-3 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Standard study abroad --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-xl font-bold text-slate-800 mb-4 flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="w-8 h-8 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center mr-3 text-sm font-bold"&gt;1&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Du Học Anh, Mỹ, Úc...</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="space-y-3 text-sm text-slate-600"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li class="flex items-start"&gt;&lt;i class="fa-solid fa-circle-xmark text-red-500 mt-1 mr-2"&gt;&lt;/i&gt; Chi phí học phí và sinh hoạt cực kỳ đắt đỏ (hàng tỷ đồng/năm).&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li class="flex items-start"&gt;&lt;i class="fa-solid fa-circle-xmark text-red-500 mt-1 mr-2"&gt;&lt;/i&gt; Áp lực tài chính đè nặng lên gia đình trong suốt quá trình học.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li class="flex items-start"&gt;&lt;i class="fa-solid fa-circle-xmark text-red-500 mt-1 mr-2"&gt;&lt;/i&gt; Khó xin việc sau tốt nghiệp, chính sách định cư vô cùng thắt chặt.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Labor export --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-xl font-bold text-slate-800 mb-4 flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="w-8 h-8 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center mr-3 text-sm font-bold"&gt;2&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Xuất Khẩu Lao Động (XKLĐ)</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="space-y-3 text-sm text-slate-600"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li class="flex items-start"&gt;&lt;i class="fa-solid fa-circle-xmark text-red-500 mt-1 mr-2"&gt;&lt;/i&gt; Học viên phải đánh đổi sức khỏe, tuổi trẻ ở những công việc chân tay nặng nhọc.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li class="flex items-start"&gt;&lt;i class="fa-solid fa-circle-xmark text-red-500 mt-1 mr-2"&gt;&lt;/i&gt; Giải quyết vấn đề tài chính ngắn hạn nhưng thiếu cơ hội phát triển dài hạn.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li class="flex items-start"&gt;&lt;i class="fa-solid fa-circle-xmark text-red-500 mt-1 mr-2"&gt;&lt;/i&gt; Hết hạn hợp đồng bắt buộc phải về nước, khó có cơ hội định cư.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Germany vocational study - CMMB --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-brand-navy text-white p-8 rounded-2xl glow-gold border-2 border-brand-gold relative transform lg:-translate-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-brand-gold text-brand-navy font-bold text-xs uppercase px-4 py-1 rounded-full tracking-wider shadow-md"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>LỰA CHỌN TỐI ƯU NHẤT</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-xl font-bold text-brand-gold mb-4 flex items-center mt-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="w-8 h-8 rounded-full bg-brand-gold text-brand-navy flex items-center justify-center mr-3 text-sm font-extrabold"&gt;3&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Du Học Nghề Đức (CMMB)</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;ul class="space-y-3 text-sm text-slate-200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li class="flex items-start"&gt;&lt;i class="fa-solid fa-circle-check text-brand-gold mt-1 mr-2"&gt;&lt;/i&gt; Miễn hoàn toàn học phí 100% suốt 3 năm đào tạo tại Đức.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li class="flex items-start"&gt;&lt;i class="fa-solid fa-circle-check text-brand-gold mt-1 mr-2"&gt;&lt;/i&gt; Nhận lương thực hành hấp dẫn: 1000 - 1500 Euro/tháng ngay khi học.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li class="flex items-start"&gt;&lt;i class="fa-solid fa-circle-check text-brand-gold mt-1 mr-2"&gt;&lt;/i&gt; Bằng cấp giá trị quốc tế, cơ hội học lên cao không giới hạn.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;li class="flex items-start"&gt;&lt;i class="fa-solid fa-circle-check text-brand-gold mt-1 mr-2"&gt;&lt;/i&gt; 100% có việc làm ngay sau tốt nghiệp &amp; cơ hội định cư vĩnh viễn.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Core Advantages Cards --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="py-20 bg-white"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Benefit 1 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:-translate-y-1 transition duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-brand-blue text-4xl mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-file-shield"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-lg font-bold text-brand-navy mb-2"&gt;Tỷ Lệ Đậu Visa Tuyệt Đối&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm"&gt;Điều kiện rộng mở cho các bạn trẻ Việt Nam, hồ sơ xử lý chuẩn chỉ giúp tối đa tỷ lệ đạt Visa CHLB Đức.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Benefit 2 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:-translate-y-1 transition duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-brand-blue text-4xl mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-hand-holding-dollar"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-lg font-bold text-brand-navy mb-2"&gt;Tối Ưu Chi Phí&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm"&gt;Miễn học phí, nhận lương thực hành hàng tháng đảm bảo học viên có thể tự trang trải sinh hoạt tại Đức.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Benefit 3 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:-translate-y-1 transition duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-brand-blue text-4xl mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-earth-americas"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-lg font-bold text-brand-navy mb-2"&gt;Bằng Cấp Quốc Tế&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm"&gt;Bằng nghề do CHLB Đức cấp có giá trị toàn cầu, mở rộng cơ hội học lên Cao đẳng chuyên sâu, Đại học.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Benefit 4 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:-translate-y-1 transition duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-brand-blue text-4xl mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-house-chimney-user"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-lg font-bold text-brand-navy mb-2"&gt;Định Cư Bền Vững&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm"&gt;Cam kết 100% có việc làm ổn định sau tốt nghiệp, lộ trình xin định cư vĩnh viễn và nhập quốc tịch rõ ràng.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Filterable Vocational Programs Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="chuong-trinh" class="py-20 bg-slate-50"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center max-w-3xl mx-auto mb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-brand-blue font-bold uppercase tracking-widest text-sm"&gt;HỆ THỐNG ĐA DẠNG NGÀNH NGHỀ&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl sm:text-4xl font-serif font-bold text-brand-navy mt-2"&gt;Tất Cả Chương Trình Du Học Đức&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-slate-500 mt-2"&gt;Lựa chọn ngành nghề phù hợp với năng lực và đam mê của bản thân&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="h-1 w-20 bg-brand-gold mx-auto mt-4 rounded"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Categories Tabs Header --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex flex-wrap justify-center gap-2 mb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="filterPrograms('all')" id="tab-all" class="program-tab active px-5 py-2.5 rounded-full text-sm font-semibold transition bg-brand-navy text-white shadow-md"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Tất cả ngành</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="filterPrograms('technical')" id="tab-technical" class="program-tab px-5 py-2.5 rounded-full text-sm font-semibold transition bg-white text-slate-700 hover:bg-slate-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-gears mr-1"&gt;&lt;/i&gt; Khối Kỹ thuật</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="filterPrograms('service')" id="tab-service" class="program-tab px-5 py-2.5 rounded-full text-sm font-semibold transition bg-white text-slate-700 hover:bg-slate-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-utensils mr-1"&gt;&lt;/i&gt; NH-KS / Dịch vụ</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="filterPrograms('health')" id="tab-health" class="program-tab px-5 py-2.5 rounded-full text-sm font-semibold transition bg-white text-slate-700 hover:bg-slate-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-heart-pulse mr-1"&gt;&lt;/i&gt; Chăm sóc sức khỏe</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="filterPrograms('office')" id="tab-office" class="program-tab px-5 py-2.5 rounded-full text-sm font-semibold transition bg-white text-slate-700 hover:bg-slate-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-file-invoice-dollar mr-1"&gt;&lt;/i&gt; Khối Văn phòng</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Programs Grid --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="programs-container" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Category: Technical --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="technical"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-blue-100 text-blue-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;Khối Kỹ Thuật&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-helmet-safety text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Xây dựng &amp; Hoàn thiện bề mặt&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Chuyên sâu về Sơn, Thiết kế tường, Ốp lát sàn tiêu chuẩn chất lượng cao của Châu Âu.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;~1,100€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="technical"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-blue-100 text-blue-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;Khối Kỹ Thuật&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-screwdriver-wrench text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Cơ khí công nghiệp &amp; Kim loại&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Đứng máy gia công CNC, lắp ráp chi tiết máy, cơ khí chế tạo và bảo trì thiết bị nông nghiệp.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;~1,200€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="technical"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-blue-100 text-blue-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;Khối Kỹ Thuật&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-bolt text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Điện - Điện tử&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Vận hành và bảo dưỡng mạng lưới hệ thống điện công nghiệp và dân dụng tại Đức.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;~1,150€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="technical"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-blue-100 text-blue-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;Khối Kỹ Thuật&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-truck-ramp-box text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Logistics &amp; Chuỗi cung ứng&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Quản lý kho vận, điều phối hàng hóa xuất nhập khẩu tại trung tâm vận tải Đức.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;~1,100€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="technical"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-blue-100 text-blue-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;Khối Kỹ Thuật&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-code text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Công nghệ thông tin (IT)&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Phát triển phần mềm hệ thống và quản trị mạng doanh nghiệp chuẩn quốc tế.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;~1,250€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Category: Service --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="service"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-amber-100 text-amber-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;NH-KS / Dịch vụ&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-kitchen-set text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Đầu bếp chuyên nghiệp&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Đào tạo nghệ thuật ẩm thực đẳng cấp, quản lý bếp ăn tiêu chuẩn châu Âu.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;~1,100€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="service"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-amber-100 text-amber-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;NH-KS / Dịch vụ&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-hotel text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Nghiệp vụ Nhà hàng - Khách sạn&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Quản lý và vận hành khách sạn lớn, chuỗi nhà hàng nổi tiếng của Đức.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;~1,050€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="service"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-amber-100 text-amber-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;NH-KS / Dịch vụ&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-cookie-bite text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Làm bánh quầy cafe &amp; Bán thực phẩm&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Công nghệ làm bánh mì, bánh ngọt truyền thống Đức &amp; vận hành hệ thống chuỗi cafe cao cấp.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;~1,000€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Category: Health --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="health"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-emerald-100 text-emerald-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;Chăm sóc sức khỏe&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-user-nurse text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Điều dưỡng đa khoa (Nóng nhất)&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Chăm sóc bệnh nhân tại các bệnh viện, trung tâm y tế lớn hàng đầu của Đức.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;1,300€ - 1,500€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="health"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-emerald-100 text-emerald-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;Chăm sóc sức khỏe&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-tooth text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Trợ lý nha sĩ&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Hỗ trợ các kỹ thuật nha khoa lâm sàng tại phòng khám nha khoa uy tín quốc tế.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;~1,100€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="health"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-emerald-100 text-emerald-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;Chăm sóc sức khỏe&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-wheelchair text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Vật lý trị liệu &amp; Phục hồi chức năng&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Học về y học phục hồi và xoa bóp, tập luyện trị liệu cho bệnh nhân chấn thương.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;~1,150€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Category: Office --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="office"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-purple-100 text-purple-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;Khối Văn Phòng&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-calculator text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Nhân viên thuế doanh nghiệp&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Học nghiệp vụ thuế quan, hỗ trợ tài chính cho doanh nghiệp Đức.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;~1,100€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="program-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition duration-300 hover:shadow-md" data-category="office"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-start mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-purple-100 text-purple-700 text-xs px-2.5 py-1 rounded-full font-bold"&gt;Khối Văn Phòng&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-user-tie text-2xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-lg font-bold text-brand-navy mb-3"&gt;Nhân viên văn phòng quản lý hành chính&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4"&gt;Tổ chức, sắp xếp công văn, hợp đồng và quản trị hệ thống văn phòng chuyên nghiệp.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="border-t border-slate-100 pt-3 flex justify-between items-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Lương thực hành: &lt;strong class="text-brand-blue"&gt;~1,100€&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="text-brand-blue font-bold hover:underline"&gt;Tư vấn ngay &lt;i class="fa-solid fa-chevron-right ml-1"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Brand Credibility / Education Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="dao-tao" class="py-20 bg-white"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid lg:grid-cols-2 gap-12 items-center"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Graphic &amp; Stats --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="space-y-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="text-brand-blue font-bold uppercase tracking-widest text-sm"&gt;CHẤT LƯỢNG ĐÀO TẠO KHÁC BIỆT&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h2 class="text-3xl sm:text-4xl font-serif font-bold text-brand-navy"&gt;Hệ Thống Đào Tạo Đạt Tiêu Chuẩn Quốc Tế&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>CMMB tự hào sở hữu đội ngũ giáo viên giàu kinh nghiệm, giảng dạy với phương pháp hiệu quả giúp học viên tiếp thu nhanh chóng và dễ dàng đạt được chứng chỉ tiếng Đức theo yêu cầu.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-start"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex-shrink-0 w-10 h-10 bg-brand-gold/20 text-brand-blue rounded-lg flex items-center justify-center mr-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;i class="fa-solid fa-chalkboard-user"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;h4 class="font-bold text-brand-navy"&gt;Đội ngũ giáo viên bản xứ và thạc sĩ giàu kinh nghiệm&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-slate-500 text-sm"&gt;Học ngoại ngữ thông qua thực hành thực tế, tăng phản xạ giao tiếp tự nhiên.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-start"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex-shrink-0 w-10 h-10 bg-brand-gold/20 text-brand-blue rounded-lg flex items-center justify-center mr-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;i class="fa-solid fa-laptop-code"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;h4 class="font-bold text-brand-navy"&gt;Hệ thống phòng LAB hiện đại bậc nhất&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-slate-500 text-sm"&gt;Trang bị tai nghe, máy tính cấu hình cao hỗ trợ rèn luyện các kỹ năng nghe nói hiệu quả.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-start"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex-shrink-0 w-10 h-10 bg-brand-gold/20 text-brand-blue rounded-lg flex items-center justify-center mr-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;i class="fa-solid fa-shield-halved"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;h4 class="font-bold text-brand-navy"&gt;Hệ thống phòng thi thử chuẩn quốc tế&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-slate-500 text-sm"&gt;Mô phỏng kỳ thi thực tế của viện Goethe, Telc giúp học viên tự tin vượt qua kì thi chính thức.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Classroom &amp; Daily Joy Widget --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-gradient-to-br from-brand-navy to-brand-blue text-white p-8 rounded-2xl shadow-xl relative overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute -right-16 -bottom-16 w-48 h-48 bg-white/5 rounded-full"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-xl font-bold mb-4 flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-bell text-brand-gold mr-2 animate-bounce"&gt;&lt;/i&gt; Tin Vui Mỗi Ngày Tại CMMB</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-sm text-slate-300 mb-6"&gt;Chúng tôi hạnh phúc đón tin vui học viên thi đỗ chứng chỉ B1 liên tục mỗi ngày!&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-white/5 border border-white/10 rounded-xl p-4 space-y-3 mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex justify-between text-xs text-brand-gold font-bold"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span&gt;HỌC VIÊN ĐẠT ĐIỂM B1 ĐỢT NÀY&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span&gt;GOETHE / TELC&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="text-xs space-y-2 text-slate-200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex justify-between py-1 border-b border-white/10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span&gt;Trần Hoàng Quân (Nghệ An)&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="bg-emerald-500 text-white px-1.5 py-0.5 rounded text-xxs font-semibold"&gt;Đậu B1 Telc&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex justify-between py-1 border-b border-white/10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span&gt;Vũ Thị Mai Anh (Nam Định)&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="bg-emerald-500 text-white px-1.5 py-0.5 rounded text-xxs font-semibold"&gt;Đậu B1 Goethe&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex justify-between py-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span&gt;Phạm Minh Đức (Hà Nội)&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="bg-emerald-500 text-white px-1.5 py-0.5 rounded text-xxs font-semibold"&gt;Đậu B1 Telc&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#dang-ky" class="inline-block bg-brand-gold text-brand-navy font-bold text-xs px-6 py-3 rounded-lg hover:bg-yellow-400 transition uppercase tracking-wider"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Tìm hiểu phương pháp học nhanh của CMMB</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Alumni Success Stories / Media Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="cam-nhan" class="py-20 bg-slate-50 border-t border-b border-slate-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center max-w-3xl mx-auto mb-16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-brand-blue font-bold uppercase tracking-widest text-sm"&gt;CON NGƯỜI THẬT - VIỆC THẬT&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl sm:text-4xl font-serif font-bold text-brand-navy mt-2"&gt;Hành Trình Du Học Thành Công Của Học Viên&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="h-1 w-20 bg-brand-gold mx-auto mt-4 rounded"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Alumni Stories Grid --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Story 1 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-brand-navy p-6 text-white text-center relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute top-4 right-4 bg-brand-gold text-brand-navy font-bold text-xs px-2.5 py-1 rounded-full uppercase"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Chuyên viên</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-user-check text-4xl text-brand-gold mb-2"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="font-bold text-lg"&gt;Nguyễn Minh Chiến&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-slate-300"&gt;Ngành: Cách âm cách nhiệt tại Đức&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-slate-600 text-sm italic"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>"Từ những ngày đầu bỡ ngỡ học tiếng Đức ở CMMB Việt Nam cho tới khi hoàn thiện thủ tục bay, tôi luôn được các thầy cô dìu dắt tận tình. Giờ đây công việc cách âm tại Đức có mức lương rất tốt."</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Story 2 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-brand-navy p-6 text-white text-center relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute top-4 right-4 bg-brand-gold text-brand-navy font-bold text-xs px-2.5 py-1 rounded-full uppercase"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Xuất sắc</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-user-doctor text-4xl text-brand-gold mb-2"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="font-bold text-lg"&gt;Học viên Ngọc Anh&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-slate-300"&gt;Ngành: Điều dưỡng đa khoa&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-slate-600 text-sm italic"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Ngọc Anh xuất sắc tốt nghiệp bằng ưu tú ngành Điều dưỡng tại CHLB Đức. Ban lãnh đạo CMMB đã sang tận nơi chúc mừng và tặng quà động viên tinh thần em tiếp tục vững bước.</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Story 3 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-brand-navy p-6 text-white text-center relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute top-4 right-4 bg-brand-gold text-brand-navy font-bold text-xs px-2.5 py-1 rounded-full uppercase"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Văn phòng</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-user-tie text-4xl text-brand-gold mb-2"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="font-bold text-lg"&gt;Nguyễn Minh Thành&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-slate-300"&gt;Ngành: Quản lý văn phòng&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-slate-600 text-sm italic"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>"Lựa chọn du học nghề Văn phòng tại Đức là quyết định sáng suốt nhất của tôi. CMMB đã giúp tôi hiện thực hóa giấc mơ làm việc trong môi trường công sở văn minh hàng đầu thế giới."</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Story 4 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-brand-navy p-6 text-white text-center relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute top-4 right-4 bg-brand-gold text-brand-navy font-bold text-xs px-2.5 py-1 rounded-full uppercase"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>NH-KS</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-bell-concierge text-4xl text-brand-gold mb-2"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="font-bold text-lg"&gt;Nguyễn Thị Kiều Ngọc&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-slate-300"&gt;Ngành: Nhà hàng Khách sạn&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-slate-600 text-sm italic"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Hiện đang làm việc tại hệ thống khách sạn cao cấp của Đức. Kiều Ngọc chia sẻ môi trường làm việc vô cùng chuyên nghiệp và thân thiện, chế độ đãi ngộ xuất sắc.</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Story 5 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-brand-navy p-6 text-white text-center relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute top-4 right-4 bg-brand-gold text-brand-navy font-bold text-xs px-2.5 py-1 rounded-full uppercase"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Vợ chồng</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-people-roof text-4xl text-brand-gold mb-2"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="font-bold text-lg"&gt;Tuấn Anh - Diệu Anh&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-slate-300"&gt;Nắm tay nhau định cư Đức&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-slate-600 text-sm italic"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Hành trình nắm tay nhau đi từ Việt Nam sang Nhật Bản và cuối cùng quyết định chọn CHLB Đức làm bến đỗ bình yên cho tương lai gia đình nhỏ của mình thông qua CMMB.</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Story 6 (VIP) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-brand-navy text-white rounded-2xl overflow-hidden shadow-md border border-brand-gold/30"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="p-6 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="inline-block bg-brand-gold text-brand-navy font-bold text-xxs px-2.5 py-1 rounded-full uppercase mb-4"&gt;NIỀM TIN VÀNG&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4 border border-brand-gold/30"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fa-solid fa-shield-heart text-2xl text-brand-gold"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="font-bold text-lg text-brand-gold"&gt;NSND Trần Mạnh Cường&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-slate-300"&gt;Tin Tưởng Đồng Hành&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-slate-200 text-sm italic mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>"Niềm hạnh phúc lớn nhất của tôi là khi nhìn thấy con trai tự lập và trưởng thành rực rỡ trên hành trình du học nghề Đức cùng CMMB Việt Nam."</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Simulated Video Showcase Component --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="mt-16 bg-white p-8 rounded-2xl shadow-sm border border-slate-100 max-w-4xl mx-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 class="text-xl font-bold text-brand-navy text-center mb-6"&gt;Trực quan trải nghiệm đón bay &amp; làm thủ tục của CMMB&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid md:grid-cols-2 gap-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ')" class="cursor-pointer relative group overflow-hidden rounded-xl bg-slate-900 aspect-video flex items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;img src="https://placehold.co/600x337/0B192C/FFFFFF?text=Don+Bay+Tai+Duc" alt="Đón bay" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/600x400/0B192C/FFFFFF?text=Don+Bay+Tai+Duc'"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute inset-0 bg-brand-navy/30 group-hover:bg-brand-navy/10 transition"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="w-12 h-12 rounded-full bg-brand-gold text-brand-navy flex items-center justify-center text-lg shadow-lg relative z-10 group-hover:scale-110 transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fa-solid fa-play ml-0.5"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="absolute bottom-3 left-3 text-xs font-bold text-white bg-brand-navy/80 px-2 py-1 rounded"&gt;Đón bay học viên tại Đức&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ')" class="cursor-pointer relative group overflow-hidden rounded-xl bg-slate-900 aspect-video flex items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;img src="https://placehold.co/600x337/1E3E62/FFFFFF?text=Thu+Tuc+Tam+Tru" alt="Thủ tục tạm trú" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/600x400/1E3E62/FFFFFF?text=Thu+Tuc+Tam+Tru'"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute inset-0 bg-brand-navy/30 group-hover:bg-brand-navy/10 transition"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="w-12 h-12 rounded-full bg-brand-gold text-brand-navy flex items-center justify-center text-lg shadow-lg relative z-10 group-hover:scale-110 transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fa-solid fa-play ml-0.5"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="absolute bottom-3 left-3 text-xs font-bold text-white bg-brand-navy/80 px-2 py-1 rounded"&gt;Làm thủ tục tạm trú tại Đức&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- International Cooperation --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="py-20 bg-white"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center max-w-3xl mx-auto mb-16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-brand-blue font-bold uppercase tracking-widest text-sm"&gt;HỢP TÁC QUỐC TẾ CHẶT CHẼ&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl sm:text-4xl font-serif font-bold text-brand-navy mt-2"&gt;Báo Chí Đức &amp; Đối Tác Nói Gì Về CMMB&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="h-1 w-20 bg-brand-gold mx-auto mt-4 rounded"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Partners and Seminar Grid --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 flex flex-col justify-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4 italic"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>"CMMB Việt Nam là đối tác tuyển sinh đào tạo uy tín cao, luôn mang lại nguồn học viên năng động, giỏi ngoại ngữ và thích nghi cực tốt tại hệ thống các trường Döpfer Schulen."</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center space-x-3 border-t border-slate-200 pt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="w-10 h-10 bg-brand-navy rounded-full flex items-center justify-center text-brand-gold font-bold text-xs"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>DS</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h5 class="font-bold text-brand-navy text-xs"&gt;Trường Đào Tạo Döpfer Schulen&lt;/h5&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="text-xxs text-slate-500"&gt;CHLB Đức&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 flex flex-col justify-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4 italic"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Đại diện CMMB Việt Nam vinh dự tham gia hội thảo hợp tác trực tiếp tại Phòng Thương mại và Công nghiệp Đức (IHK) nhằm chuẩn hóa các thủ tục cấp visa nhanh.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center space-x-3 border-t border-slate-200 pt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="w-10 h-10 bg-brand-navy rounded-full flex items-center justify-center text-brand-gold font-bold text-xs"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>IHK</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h5 class="font-bold text-brand-navy text-xs"&gt;Hội thảo Quốc tế IHK&lt;/h5&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="text-xxs text-slate-500"&gt;Hamburg, Đức&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 flex flex-col justify-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-600 text-sm mb-4 italic"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Ban lãnh đạo CMMB Việt Nam tham dự hội nghị lớn thảo luận về quyền lợi và chính sách an sinh xã hội cho du học sinh quốc tế tại Hotel Vier Jahreszeiten Hamburg.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center space-x-3 border-t border-slate-200 pt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="w-10 h-10 bg-brand-navy rounded-full flex items-center justify-center text-brand-gold font-bold text-xs"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>HV</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h5 class="font-bold text-brand-navy text-xs"&gt;Hotel Vier Jahreszeiten&lt;/h5&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="text-xxs text-slate-500"&gt;Hamburg, Đức&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- The Companion Roadmap --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="dong-hanh" class="py-20 bg-slate-900 text-white relative overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="absolute inset-0 opacity-5 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:24px_24px]"&gt;&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center max-w-3xl mx-auto mb-16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-brand-gold font-bold uppercase tracking-widest text-sm"&gt;HÀNH TRÌNH KHÔNG ĐƠN ĐỘC&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-3xl sm:text-4xl font-serif font-bold mt-2"&gt;CMMB Đồng Hành Cùng Bạn Từ Bước Chân Đầu Tiên&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-slate-400 mt-2"&gt;Chúng tôi không chỉ làm hồ sơ du học, chúng tôi đồng hành lâu dài tại Đức&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="h-1 w-20 bg-brand-gold mx-auto mt-4 rounded"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Responsive Roadmap Grid --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Step 1 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white/5 border border-white/10 p-6 rounded-2xl relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="absolute -top-4 left-6 bg-brand-gold text-brand-navy font-bold w-8 h-8 rounded-full flex items-center justify-center text-sm shadow-md"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>1</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="font-bold text-lg mt-2 text-brand-gold mb-2"&gt;Đào tạo chuẩn chỉnh&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-300 text-xs leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Học tiếng Đức từ số 0 đến B1/B2 với lộ trình khoa học, rèn luyện cùng giáo viên giàu kinh nghiệm để nhanh đạt chuẩn.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Step 2 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white/5 border border-white/10 p-6 rounded-2xl relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="absolute -top-4 left-6 bg-brand-gold text-brand-navy font-bold w-8 h-8 rounded-full flex items-center justify-center text-sm shadow-md"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>2</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="font-bold text-lg mt-2 text-brand-gold mb-2"&gt;Xử lý hồ sơ trọn gói&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-300 text-xs leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Tư vấn ngành nghề phù hợp, dịch thuật công chứng, luyện phỏng vấn hợp đồng tại Đức và xin Visa với tỷ lệ thành công 100%.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Step 3 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white/5 border border-white/10 p-6 rounded-2xl relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="absolute -top-4 left-6 bg-brand-gold text-brand-navy font-bold w-8 h-8 rounded-full flex items-center justify-center text-sm shadow-md"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>3</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="font-bold text-lg mt-2 text-brand-gold mb-2"&gt;Đón bay &amp; Ổn định tại Đức&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-300 text-xs leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Đại diện CMMB tại Đức đón bạn ngay tại sân bay, đưa về nơi ở của chủ lao động, hỗ trợ đăng ký tạm trú tạm vắng từ những ngày đầu.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Step 4 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white/5 border border-white/10 p-6 rounded-2xl relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="absolute -top-4 left-6 bg-brand-gold text-brand-navy font-bold w-8 h-8 rounded-full flex items-center justify-center text-sm shadow-md"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>4</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="font-bold text-lg mt-2 text-brand-gold mb-2"&gt;Chăm sóc &amp; Kết nối suốt 3 năm&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-300 text-xs leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Thăm hỏi học viên dịp Tết cổ truyền tại Đức, tổ chức các cuộc họp phụ huynh hai đầu cầu để gia đình hoàn toàn an tâm gửi gắm.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- CTA Lead Form Section with Trust badges --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="dang-ky" class="py-20 bg-white"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-slate-50 rounded-3xl border border-slate-100 shadow-xl overflow-hidden grid lg:grid-cols-12"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Left panel: Trust Badges --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="lg:col-span-5 bg-brand-navy text-white p-8 sm:p-12 flex flex-col justify-between relative overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute inset-0 opacity-5 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"&gt;&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="relative z-10 space-y-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="text-brand-gold text-xs font-bold uppercase tracking-wider"&gt;CƠ HỘI CHỈ CÓ TRONG THÁNG NÀY&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-3xl font-serif font-bold text-white"&gt;Bắt đầu con đường tương lai mới của bạn!&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-slate-300 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Đừng bỏ lỡ chương trình du học nghề Đức để gia đình và bản thân bạn có được sự bứt phá tốt nhất về sự nghiệp tại quốc gia phát triển bậc nhất Châu Âu.</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="relative z-10 space-y-4 pt-8 border-t border-white/10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center space-x-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fa-solid fa-gift text-brand-gold text-xl"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="text-sm font-semibold"&gt;Nhận ngay ưu đãi trị giá lên tới 500 Euro&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center space-x-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fa-solid fa-file-pdf text-brand-gold text-xl"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="text-sm font-semibold"&gt;Trọn bộ giáo trình &amp; tài liệu tiếng Đức MIỄN PHÍ&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center space-x-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fa-solid fa-handshake-angle text-brand-gold text-xl"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="text-sm font-semibold"&gt;Tư vấn trực tiếp 1-1 với cố vấn chuyên môn CMMB&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Right panel: Registration Form --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="lg:col-span-7 p-8 sm:p-12 bg-white"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-2xl font-bold text-brand-navy mb-2"&gt;Đăng Ký Nhận Tư Vấn Chi Tiết&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-slate-500 text-sm mb-6"&gt;Điền đầy đủ thông tin bên dưới, chuyên viên của CMMB sẽ liên hệ với bạn trong thời gian sớm nhất.&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;form id="main-registration-form" onsubmit="handleFormSubmit(event)" class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="grid sm:grid-cols-2 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"&gt;Họ tên học viên &lt;span class="text-red-500"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="text" required class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-slate-800 placeholder-slate-400 focus:outline-none focus:border-brand-blue focus:bg-white transition text-sm" placeholder="Nguyễn Văn A"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"&gt;Số điện thoại / Zalo &lt;span class="text-red-500"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="tel" required class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-slate-800 placeholder-slate-400 focus:outline-none focus:border-brand-blue focus:bg-white transition text-sm" placeholder="09xx xxx xxx"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="grid sm:grid-cols-2 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"&gt;Năm sinh học viên &lt;span class="text-red-500"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="number" required min="1990" max="2012" class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-slate-800 placeholder-slate-400 focus:outline-none focus:border-brand-blue focus:bg-white transition text-sm" placeholder="200x"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"&gt;Trình độ học vấn hiện tại&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;select class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-slate-800 focus:outline-none focus:border-brand-blue focus:bg-white transition text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option&gt;Đã tốt nghiệp THPT&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option&gt;Đang học Đại học / Cao đẳng&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option&gt;Đã tốt nghiệp Đại học / Cao đẳng&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option&gt;Khác&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"&gt;Ngành nghề bạn đang quan tâm nhất&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;select class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-slate-800 focus:outline-none focus:border-brand-blue focus:bg-white transition text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option&gt;Khối Chăm sóc sức khỏe (Điều dưỡng, Vật lý trị liệu, Trợ lý nha sĩ...)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option&gt;Khối NH-KS / Dịch vụ (Đầu bếp, Nhà hàng, Khách sạn, Làm bánh...)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option&gt;Khối Kỹ thuật (Xây dựng, Cơ khí, Điện tử, Logistics, CNTT...)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option&gt;Khối Văn phòng (Nhân viên thuế, Quản trị văn phòng...)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option&gt;Chưa quyết định - Cần tư vấn thêm&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"&gt;Lời nhắn của bạn (Nếu có)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;textarea class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-slate-800 placeholder-slate-400 focus:outline-none focus:border-brand-blue focus:bg-white transition text-sm h-24" placeholder="Ví dụ: Tôi muốn tư vấn cụ thể lộ trình đóng phí và cam kết hợp đồng..."&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button type="submit" class="w-full bg-brand-navy hover:bg-brand-blue text-white font-extrabold py-4 rounded-xl shadow-lg transition duration-300 hover:shadow-brand-navy/30 tracking-wider uppercase text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Đăng Ký Đón Nhận Cơ Hội Ngay &lt;i class="fa-solid fa-arrow-right-to-bracket ml-1 text-brand-gold"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Detailed Address &amp; Contact Footer --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer class="bg-brand-navy text-slate-300 pt-16 pb-8 border-t border-slate-800"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Column 1: Intro --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex items-center space-x-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-white/10 p-2 rounded text-brand-gold font-bold text-xl tracking-wider"&gt;CMMB&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="font-bold text-white text-lg"&gt;CMMB VIỆT NAM&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xs text-slate-400 leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Trung tâm ngoại ngữ và tư vấn du học Đức uy tín hàng đầu Việt Nam. Chất lượng đào tạo vượt trội và sự đồng hành hoàn thiện trọn gói từ Việt Nam tới nước Đức.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex space-x-3 text-lg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="https://cmmbvietnam.com/" class="hover:text-brand-gold transition"&gt;&lt;i class="fa-solid fa-globe"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="https://www.youtube.com/@CMMBVIETNAM" class="hover:text-brand-gold transition"&gt;&lt;i class="fa-brands fa-youtube"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="#" class="hover:text-brand-gold transition"&gt;&lt;i class="fa-brands fa-facebook"&gt;&lt;/i&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Column 2: Hanoi Offices --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h5 class="text-white font-bold text-sm border-l-2 border-brand-gold pl-3"&gt;VĂN PHÒNG HÀ NỘI&lt;/h5&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="space-y-2 text-xs leading-relaxed text-slate-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;strong class="text-slate-300"&gt;Cơ sở 1:&lt;/strong&gt; Đức Đại Office, 302 Nguyễn Trãi, Nam Từ Liêm, Hà Nội&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;strong class="text-slate-300"&gt;Cơ sở 2:&lt;/strong&gt; Số 8 Phan Văn Trường, Dịch Vọng Hậu, Cầu Giấy, Hà Nội&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;i class="fa-solid fa-phone text-brand-gold mr-1"&gt;&lt;/i&gt; Hotline: &lt;span class="text-slate-300"&gt;024.7304.1711&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;i class="fa-solid fa-mobile-screen-button text-brand-gold mr-1"&gt;&lt;/i&gt; Zalo: &lt;span class="text-slate-300"&gt;098.650.4482&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Column 3: HCMC Offices --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h5 class="text-white font-bold text-sm border-l-2 border-brand-gold pl-3"&gt;VĂN PHÒNG TP. HỒ CHÍ MINH&lt;/h5&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="space-y-2 text-xs leading-relaxed text-slate-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;strong class="text-slate-300"&gt;Cơ sở 1:&lt;/strong&gt; 255 Nguyễn Đình Chiểu, P5, Quận 3, TP. HCM&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;strong class="text-slate-300"&gt;Cơ sở 2:&lt;/strong&gt; 75 Đường Số 3, Cư xá Đô Thành, Quận 3, TP. HCM&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;strong class="text-slate-300"&gt;Cơ sở 3:&lt;/strong&gt; 31 Phan Huy Ích, Phường 15, Quận Tân Bình, TP. HCM&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;i class="fa-solid fa-phone text-brand-gold mr-1"&gt;&lt;/i&gt; Hotline: &lt;span class="text-slate-300"&gt;028.7304.1711&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;i class="fa-solid fa-mobile-screen-button text-brand-gold mr-1"&gt;&lt;/i&gt; Zalo: &lt;span class="text-slate-300"&gt;094.870.1380&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Column 4: Germany Office --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h5 class="text-white font-bold text-sm border-l-2 border-brand-gold pl-3"&gt;VĂN PHÒNG CHLB ĐỨC&lt;/h5&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="space-y-2 text-xs leading-relaxed text-slate-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;strong class="text-slate-300"&gt;Địa chỉ:&lt;/strong&gt; Turmstr. 29, 89231 Neu-Ulm, CHLB Đức&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;i class="fa-solid fa-phone text-brand-gold mr-1"&gt;&lt;/i&gt; Tel / Viber / Zalo / Whatsapp: &lt;br&gt; &lt;span class="text-slate-300"&gt;017.339.11278&lt;/span&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-slate-800 pt-8 text-center text-xs text-slate-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;© 2026 CMMB Việt Nam. Bản quyền được bảo lưu. Thiết kế &amp; Phát triển dựa trên tài liệu CMMB Việt Nam.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- SUCCESS MODAL (Replaces intrusive alerts) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="success-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Backdrop --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div onclick="closeSuccessModal()" class="absolute inset-0 bg-slate-900/80 backdrop-blur-sm"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Modal Content --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 relative z-10 text-center shadow-2xl border border-slate-100 transform scale-95 transition-all"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;i class="fa-solid fa-envelope-circle-check"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="text-2xl font-bold text-brand-navy mb-2"&gt;Cảm ơn bạn đã đăng ký!&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-slate-600 text-sm mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Thông tin của bạn đã được chuyển tới bộ phận tuyển sinh. Chuyên viên của CMMB sẽ liên hệ với bạn trong thời gian sớm nhất. Vui lòng chú ý điện thoại nhé!</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button onclick="closeSuccessModal()" class="w-full bg-brand-navy text-white font-bold py-3 rounded-xl hover:bg-brand-blue transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Đóng</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- VIDEO MODAL --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="video-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Backdrop --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div onclick="closeVideoModal()" class="absolute inset-0 bg-slate-900/90 backdrop-blur-sm"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Modal Content --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-black rounded-2xl max-w-3xl w-full aspect-video relative z-10 overflow-hidden shadow-2xl border border-slate-800"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button onclick="closeVideoModal()" class="absolute top-4 right-4 z-20 text-white hover:text-brand-gold text-2xl transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;i class="fa-solid fa-circle-xmark"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;iframe id="video-iframe" class="w-full h-full" src="" title="Video Player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen&gt;&lt;/iframe&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Javascript Program Logic --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Toggle mobile drawer navigation</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function toggleMobileMenu() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const menu = document.getElementById('mobile-menu');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>menu.classList.toggle('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Filter through program categories dynamically</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function filterPrograms(category) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const cards = document.querySelectorAll('.program-card');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const tabs = document.querySelectorAll('.program-tab');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Set active class on corresponding tab</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tabs.forEach(tab =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tab.classList.remove('bg-brand-navy', 'text-white', 'shadow-md');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tab.classList.add('bg-white', 'text-slate-700');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const currentTab = document.getElementById(`tab-${category}`);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (currentTab) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>currentTab.classList.remove('bg-white', 'text-slate-700');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>currentTab.classList.add('bg-brand-navy', 'text-white', 'shadow-md');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Display or Hide Cards</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cards.forEach(card =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const cardCat = card.getAttribute('data-category');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (category === 'all' || cardCat === category) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>card.style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// Trigger dynamic micro transition</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>card.classList.add('animate-fade-in');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>card.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Custom Modal Form Handler</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function handleFormSubmit(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// In a real application, you'd send fetch request here.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>openSuccessModal();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.target.reset(); // clear fields</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function openSuccessModal() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const modal = document.getElementById('success-modal');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>modal.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.classList.add('overflow-hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function closeSuccessModal() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const modal = document.getElementById('success-modal');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>modal.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.classList.remove('overflow-hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Handle simulated Video Player Modal</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function openVideoModal(url) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const modal = document.getElementById('video-modal');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const iframe = document.getElementById('video-iframe');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>iframe.src = url;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>modal.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.classList.add('overflow-hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function closeVideoModal() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const modal = document.getElementById('video-modal');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const iframe = document.getElementById('video-iframe');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>iframe.src = "";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>modal.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.classList.remove('overflow-hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// On Load initialization</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.onload = function() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Apply category filter logic at start</p>
+<p class="p1"><span class="Apple-converted-space">            </span>filterPrograms('all');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
